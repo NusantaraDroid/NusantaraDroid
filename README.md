@@ -41,7 +41,7 @@ Developer Indonesia yang fokus di **Android native**, **aplikasi lintas platform
 
 40+ repositori publik yang tersebar di beberapa bidang — bisa dijelajahi langsung:
 
-- 📷 **Kamera & media** → [`NusantaraCam-Lite`](https://github.com/NusantaraDroid/NusantaraCam-Lite) *(proyek utama)*
+- 📷 **Kamera & media** → [`NusantaraCam`](https://github.com/NusantaraDroid/NusantaraCam) *(proyek utama)*
 - 🎵 **Musik & reader** → [`Z-Music`](https://github.com/NusantaraDroid/Z-Music), [`Zax-Music`](https://github.com/NusantaraDroid/Zax-Music), [`z-mic`](https://github.com/NusantaraDroid/z-mic)
 - 🎮 **Game tools** → [`Z-Engine`](https://github.com/NusantaraDroid/Z-Engine), [`GameBooster`](https://github.com/NusantaraDroid/GameBooster), [`Space-X`](https://github.com/NusantaraDroid/Space-X)
 - 🤖 **Bot & CLI** → [`zai-cli`](https://github.com/NusantaraDroid/zai-cli), [`zax-botMD`](https://github.com/NusantaraDroid/zax-botMD)
